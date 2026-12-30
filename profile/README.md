@@ -10,14 +10,18 @@ Our Android prototype includes a four-second offline microphone check and a self
 
 The first milestone is a repeatable, stationary test with two phones and two headsets. We want to measure speech clarity, mute behavior, recovery after Bluetooth disconnects and battery use before road testing.
 
-## Roadmap
+## Public projects
 
-| Area | What we want to build |
+These repositories are open for planning. The table describes our goals.
+
+| Repository | First goal |
 | --- | --- |
-| Voice and wind noise | Compare microphone placement and speech enhancement on the same spoken phrases. |
-| Hardware | Prototype a glove-friendly handlebar remote and publish the design files. |
-| Ride data | Explore local ride logs, sensor data and a customizable dashboard. |
-| Community | Curate open motorcycle projects, test methods and hardware compatibility notes. |
+| [wind-denoise](https://github.com/OpenMotorcycle/wind-denoise) | Compare helmet microphone placement and speech enhancement using the same phrases. |
+| [dashboard](https://github.com/OpenMotorcycle/dashboard) | Explore a customizable display for navigation and ride data. |
+| [ride-tracker](https://github.com/OpenMotorcycle/ride-tracker) | Keep ride logs on the device and review routes after a trip. |
+| [telemetry](https://github.com/OpenMotorcycle/telemetry) | Capture and replay motorcycle sensor readings for analysis. |
+| [hardware](https://github.com/OpenMotorcycle/hardware) | Prototype a glove-friendly handlebar remote and share the design files. |
+| [awesome-motorcycle](https://github.com/OpenMotorcycle/awesome-motorcycle) | Collect useful projects, test methods and hardware compatibility notes. |
 
 ## Get involved
 
